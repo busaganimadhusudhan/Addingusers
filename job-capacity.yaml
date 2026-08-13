@@ -12,6 +12,7 @@ authority:
   additional-approvers: []
 grants:
   users:
+    - 'busagani@gmail.com'
   - 'abhimanyu.laddha@sony.com'
   - 'adheesh.nayak@sony.com'
   - 'ashwini.patil@sony.com'
