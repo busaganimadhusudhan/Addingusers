@@ -1,0 +1,21 @@
+api:
+  file-type: 'job-capacity'
+  version: '1'
+metadata:
+  business-group: 'monetization-m2'
+  team: 'out-of-order'
+  job-name: 'affiliate'
+  description: 'JC for out-of-order with manager abhishikta vaddineni'
+  tags: {}
+authority:
+  owner: 'abhishikta.vaddineni@sony.com'
+  additional-approvers: []
+grants:
+  users:
+  - 'abhimanyu.laddha@sony.com'
+  - 'adheesh.nayak@sony.com'
+  - 'ashwini.patil@sony.com'
+  - 'bharathi.lakkur@sony.com'
+  - 'brenda.ng@sony.com'
+  - 'chandra.shekarbabu@sony.com'
+  - 'deepakkumar.thakur@sony.com'
